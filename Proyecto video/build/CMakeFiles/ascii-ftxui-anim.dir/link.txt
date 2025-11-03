@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/ascii-ftxui-anim.dir/src/ejemplo.cpp.o" -o ascii-ftxui-anim  /usr/local/lib/libftxui-screen.a /usr/local/lib/libftxui-dom.a /usr/local/lib/libftxui-component.a /usr/local/lib/libftxui-dom.a /usr/local/lib/libftxui-screen.a 

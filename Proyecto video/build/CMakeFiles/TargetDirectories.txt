@@ -1,0 +1,3 @@
+/workspaces/3E252/Proyecto video/build/CMakeFiles/ascii-ftxui-anim.dir
+/workspaces/3E252/Proyecto video/build/CMakeFiles/edit_cache.dir
+/workspaces/3E252/Proyecto video/build/CMakeFiles/rebuild_cache.dir
